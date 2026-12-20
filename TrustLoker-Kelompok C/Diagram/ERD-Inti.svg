@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="20" y="25" width="285" height="110" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="34" y="50" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">users</text>
+<text x="34" y="73" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">PK id</text>
+<text x="34" y="92" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">email, role</text>
+<rect x="335" y="25" width="285" height="110" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="349" y="50" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">students</text>
+<text x="349" y="73" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">PK/FK user_id</text>
+<text x="349" y="92" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">full_name, campus</text>
+<rect x="650" y="25" width="285" height="110" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="664" y="50" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">companies</text>
+<text x="664" y="73" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">PK id</text>
+<text x="664" y="92" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">name, nib, verification_status</text>
+<rect x="650" y="220" width="285" height="130" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="664" y="245" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">job_listings</text>
+<text x="664" y="268" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">PK id</text>
+<text x="664" y="287" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">FK company_id</text>
+<text x="664" y="306" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">title, status, close_date</text>
+<rect x="335" y="220" width="285" height="130" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="349" y="245" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">applications</text>
+<text x="349" y="268" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">PK id</text>
+<text x="349" y="287" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">FK student_id, listing_id</text>
+<text x="349" y="306" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">cv_file, status</text>
+<rect x="20" y="220" width="285" height="130" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="34" y="245" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">reports</text>
+<text x="34" y="268" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">PK id</text>
+<text x="34" y="287" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">FK student_id, listing_id</text>
+<text x="34" y="306" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">status, severity</text>
+<rect x="335" y="415" width="285" height="130" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="349" y="440" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">right_of_replies</text>
+<text x="349" y="463" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">PK id</text>
+<text x="349" y="482" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">FK report_id</text>
+<text x="349" y="501" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">statement, outcome</text>
+<rect x="650" y="415" width="285" height="110" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="664" y="440" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">trust_scores</text>
+<text x="664" y="463" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">PK/FK company_id</text>
+<text x="664" y="482" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">display_score, badge</text>
+<polyline points="305,70 335,70" fill="none" stroke="#13785e" stroke-width="1.6"/>
+<polygon points="335,70 326.13005077220714,74.61779175541483 326.13005077220714,65.38220824458517" fill="#13785e"/>
+<polyline points="792,135 792,220" fill="none" stroke="#13785e" stroke-width="1.6"/>
+<polygon points="792,220 787.3822082445852,211.13005077220717 796.6177917554148,211.13005077220717" fill="#13785e"/>
+<polyline points="792,350 792,415" fill="none" stroke="#13785e" stroke-width="1.6"/>
+<polygon points="792,415 787.3822082445852,406.13005077220714 796.6177917554148,406.13005077220714" fill="#13785e"/>
+<polyline points="335,100 320,100 320,195 470,195 470,220" fill="none" stroke="#13785e" stroke-width="1.6"/>
+<polygon points="470,220 465.3822082445852,211.13005077220717 474.6177917554148,211.13005077220717" fill="#13785e"/>
+<polyline points="650,280 620,280" fill="none" stroke="#13785e" stroke-width="1.6"/>
+<polygon points="620,280 628.8699492277929,275.3822082445852 628.8699492277929,284.6177917554148" fill="#13785e"/>
+<polyline points="335,115 310,115 310,245 305,245" fill="none" stroke="#13785e" stroke-width="1.6"/>
+<polygon points="305,245 313.86994922779286,240.38220824458517 313.86994922779286,249.61779175541483" fill="#13785e"/>
+<polyline points="20,300 8,300 8,395 475,395 475,415" fill="none" stroke="#13785e" stroke-width="1.6"/>
+<polygon points="475,415 470.3822082445852,406.13005077220714 479.6177917554148,406.13005077220714" fill="#13785e"/>
+<text x="20" y="390" fill="#65758b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Relasi: satu ke banyak, kecuali users–students dan companies–trust_scores (1:1).</text>
+</svg>

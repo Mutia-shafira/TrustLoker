@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="15" y="188" width="155" height="100" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="29" y="213" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">Pengguna</text>
+<text x="29" y="236" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Browser</text>
+<text x="29" y="255" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Tiga peran</text>
+<rect x="205" y="35" width="550" height="455" rx="10" fill="#f7f9fd" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="220" y="60" fill="#17345b" font-family="Arial,sans-serif" font-size="15" font-weight="700">Batas sistem TrustLoker</text>
+<rect x="235" y="175" width="205" height="105" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="249" y="200" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">Web</text>
+<text x="249" y="223" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Next.js / TypeScript</text>
+<text x="249" y="242" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Antarmuka responsif</text>
+<rect x="495" y="175" width="225" height="105" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="509" y="200" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">API</text>
+<text x="509" y="223" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">NestJS / Prisma</text>
+<text x="509" y="242" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Logika bisnis REST</text>
+<rect x="785" y="35" width="165" height="92" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="799" y="60" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">PostgreSQL</text>
+<text x="799" y="83" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Data relasional</text>
+<rect x="785" y="155" width="165" height="92" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="799" y="180" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">Redis</text>
+<text x="799" y="203" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Cache / BullMQ</text>
+<rect x="785" y="275" width="165" height="92" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="799" y="300" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">S3 storage</text>
+<text x="799" y="323" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Dokumen / CV</text>
+<rect x="495" y="355" width="225" height="100" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="509" y="380" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">Worker</text>
+<text x="509" y="403" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">BullMQ</text>
+<text x="509" y="422" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Deteksi dan notifikasi</text>
+<rect x="785" y="395" width="165" height="92" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="799" y="420" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">Email</text>
+<text x="799" y="443" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Layanan eksternal</text>
+<polyline points="170,235 235,235" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="235,235 226.13005077220717,239.61779175541483 226.13005077220717,230.38220824458517" fill="#65758b"/>
+<polyline points="440,225 495,225" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="495,225 486.13005077220714,229.61779175541483 486.13005077220714,220.38220824458517" fill="#65758b"/>
+<polyline points="720,193 745,193 745,80 785,80" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="785,80 776.1300507722071,84.61779175541483 776.1300507722071,75.38220824458517" fill="#65758b"/>
+<polyline points="720,215 763,215 763,200 785,200" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="785,200 776.1300507722071,204.61779175541483 776.1300507722071,195.38220824458517" fill="#65758b"/>
+<polyline points="720,250 770,250 770,320 785,320" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="785,320 776.1300507722071,324.6177917554148 776.1300507722071,315.3822082445852" fill="#65758b"/>
+<polyline points="610,280 610,355" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="610,355 605.3822082445852,346.13005077220714 614.6177917554148,346.13005077220714" fill="#65758b"/>
+<polyline points="720,405 785,440" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="785,440 775.0009717930967,439.86059082687547 779.3795603012061,431.7289264546722" fill="#65758b"/>
+<polyline points="720,382 750,382 750,215 785,215" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="785,215 776.1300507722071,219.61779175541483 776.1300507722071,210.38220824458517" fill="#65758b"/>
+<text x="445" y="215" fill="#17243b" font-family="Arial,sans-serif" font-size="11" font-weight="400">JSON</text>
+<text x="515" y="326" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Job</text>
+</svg>

@@ -1,0 +1,69 @@
+{
+  "method": "Node.js VM dengan DOM dan penyimpanan simulasi; bukan uji browser penuh",
+  "results": [
+    {
+      "id": "TC-01",
+      "scenario": "Lamaran valid",
+      "data": "Lowongan 1; CV PDF 1 KB",
+      "expected": "Terkirim",
+      "actual": "Terkirim",
+      "pass": true
+    },
+    {
+      "id": "TC-02",
+      "scenario": "Lamaran ganda",
+      "data": "Lowongan 1; CV PDF 1 KB",
+      "expected": "Anda sudah melamar lowongan ini.",
+      "actual": "Anda sudah melamar lowongan ini.",
+      "pass": true
+    },
+    {
+      "id": "TC-03",
+      "scenario": "Format tidak sesuai",
+      "data": "Lowongan 2; CV DOCX 1 KB",
+      "expected": "CV harus berformat PDF.",
+      "actual": "CV harus berformat PDF.",
+      "pass": true
+    },
+    {
+      "id": "TC-04",
+      "scenario": "Ukuran berlebih",
+      "data": "Lowongan 2; CV PDF 6 MB",
+      "expected": "Ukuran CV maksimal 5 MB.",
+      "actual": "Ukuran CV maksimal 5 MB.",
+      "pass": true
+    },
+    {
+      "id": "TC-05",
+      "scenario": "Lowongan ditutup",
+      "data": "Lowongan 2 ditutup; CV PDF 1 KB",
+      "expected": "Lowongan sudah ditutup atau tidak tersedia.",
+      "actual": "Lowongan sudah ditutup atau tidak tersedia.",
+      "pass": true
+    },
+    {
+      "id": "TC-06",
+      "scenario": "Tidak ada lamaran tambahan",
+      "data": "Setelah TC-02 sampai TC-05",
+      "expected": "1",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "id": "TC-07",
+      "scenario": "Batas waktu lewat",
+      "data": "Lowongan dengan tanggal tutup 01 Jan 2000",
+      "expected": "Batas waktu lowongan sudah lewat.",
+      "actual": "Batas waktu lowongan sudah lewat.",
+      "pass": true
+    },
+    {
+      "id": "TC-08",
+      "scenario": "Peran admin",
+      "data": "Pilih Admin",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    }
+  ]
+}

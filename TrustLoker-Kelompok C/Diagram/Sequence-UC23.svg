@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="10" y="15" width="150" height="42" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="19" y="42" fill="#17345b" font-family="Arial,sans-serif" font-size="15" font-weight="700">Mahasiswa</text>
+<polyline points="85,57 85,560" fill="none" stroke="#c9d5e5" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="195" y="15" width="150" height="42" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="204" y="42" fill="#17345b" font-family="Arial,sans-serif" font-size="15" font-weight="700">Web</text>
+<polyline points="270,57 270,560" fill="none" stroke="#c9d5e5" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="390" y="15" width="150" height="42" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="399" y="42" fill="#17345b" font-family="Arial,sans-serif" font-size="15" font-weight="700">API</text>
+<polyline points="465,57 465,560" fill="none" stroke="#c9d5e5" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="585" y="15" width="150" height="42" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="594" y="42" fill="#17345b" font-family="Arial,sans-serif" font-size="15" font-weight="700">PostgreSQL</text>
+<polyline points="660,57 660,560" fill="none" stroke="#c9d5e5" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="775" y="15" width="150" height="42" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="784" y="42" fill="#17345b" font-family="Arial,sans-serif" font-size="15" font-weight="700">Antrean email</text>
+<polyline points="850,57 850,560" fill="none" stroke="#c9d5e5" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="85,95 270,95" fill="none" stroke="#285bd5" stroke-width="1.6"/>
+<polygon points="270,95 261.13005077220714,99.61779175541483 261.13005077220714,90.38220824458517" fill="#285bd5"/>
+<text x="92" y="89" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Pilih lowongan dan CV</text>
+<polyline points="270,135 465,135" fill="none" stroke="#285bd5" stroke-width="1.6"/>
+<polygon points="465,135 456.13005077220714,139.61779175541483 456.13005077220714,130.38220824458517" fill="#285bd5"/>
+<text x="277" y="129" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">POST /applications</text>
+<polyline points="465,175 660,175" fill="none" stroke="#285bd5" stroke-width="1.6"/>
+<polygon points="660,175 651.1300507722071,179.61779175541483 651.1300507722071,170.38220824458517" fill="#285bd5"/>
+<text x="472" y="169" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Cek status dan duplikasi</text>
+<polyline points="660,211 465,211" fill="none" stroke="#13785e" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polygon points="465,211 473.86994922779286,206.38220824458517 473.86994922779286,215.61779175541483" fill="#13785e"/>
+<text x="472" y="205" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Hasil pemeriksaan</text>
+<rect x="25" y="230" width="910" height="310" rx="0" fill="#ffffff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="35" y="251" fill="#17345b" font-family="Arial,sans-serif" font-size="13" font-weight="700">alt [valid]</text>
+<polyline points="465,280 660,280" fill="none" stroke="#285bd5" stroke-width="1.6"/>
+<polygon points="660,280 651.1300507722071,284.6177917554148 651.1300507722071,275.3822082445852" fill="#285bd5"/>
+<text x="472" y="274" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Simpan Terkirim</text>
+<polyline points="660,311 465,311" fill="none" stroke="#13785e" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polygon points="465,311 473.86994922779286,306.3822082445852 473.86994922779286,315.6177917554148" fill="#13785e"/>
+<text x="472" y="305" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">ID lamaran</text>
+<polyline points="465,345 850,345" fill="none" stroke="#285bd5" stroke-width="1.6"/>
+<polygon points="850,345 841.1300507722071,349.6177917554148 841.1300507722071,340.3822082445852" fill="#285bd5"/>
+<text x="472" y="339" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Antrekan email</text>
+<polyline points="465,378 270,378" fill="none" stroke="#13785e" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polygon points="270,378 278.86994922779286,373.3822082445852 278.86994922779286,382.6177917554148" fill="#13785e"/>
+<text x="277" y="372" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">201 + status</text>
+<polyline points="270,410 85,410" fill="none" stroke="#13785e" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polygon points="85,410 93.86994922779284,405.3822082445852 93.86994922779284,414.6177917554148" fill="#13785e"/>
+<text x="92" y="404" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Tampilkan lamaran</text>
+<polyline points="25,429 935,429" fill="none" stroke="#c9d5e5" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="35" y="450" fill="#17345b" font-family="Arial,sans-serif" font-size="13" font-weight="700">else [tidak valid]</text>
+<polyline points="465,479 270,479" fill="none" stroke="#13785e" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polygon points="270,479 278.86994922779286,474.3822082445852 278.86994922779286,483.6177917554148" fill="#13785e"/>
+<text x="277" y="473" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Alasan penolakan</text>
+<polyline points="270,514 85,514" fill="none" stroke="#13785e" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polygon points="85,514 93.86994922779284,509.3822082445852 93.86994922779284,518.6177917554148" fill="#13785e"/>
+<text x="92" y="508" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Perbaiki masukan</text>
+</svg>

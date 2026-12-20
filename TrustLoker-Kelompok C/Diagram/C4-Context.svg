@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="340" y="185" width="280" height="130" rx="10" fill="#dce8ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="354" y="210" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">TrustLoker</text>
+<text x="354" y="233" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Platform lowongan magang</text>
+<text x="354" y="252" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">dan kerja paruh waktu</text>
+<text x="354" y="271" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Verifikasi dan pelaporan</text>
+<rect x="20" y="25" width="230" height="95" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="34" y="50" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">Mahasiswa</text>
+<text x="34" y="73" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Cari dan lamar</text>
+<text x="34" y="92" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Laporkan lowongan</text>
+<rect x="20" y="205" width="230" height="95" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="34" y="230" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">Perusahaan</text>
+<text x="34" y="253" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Kelola lowongan</text>
+<text x="34" y="272" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Ajukan verifikasi</text>
+<rect x="20" y="385" width="230" height="95" rx="10" fill="#e9f0ff" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="34" y="410" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">Admin</text>
+<text x="34" y="433" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Tinjau verifikasi</text>
+<text x="34" y="452" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Moderasi laporan</text>
+<rect x="710" y="200" width="225" height="95" rx="10" fill="#e5f4ee" stroke="#c9d5e5" stroke-width="1.2"/>
+<text x="724" y="225" fill="#17345b" font-family="Arial,sans-serif" font-size="17" font-weight="700">Layanan email</text>
+<text x="724" y="248" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">Kirim OTP dan</text>
+<text x="724" y="267" fill="#65758b" font-family="Arial,sans-serif" font-size="13" font-weight="400">notifikasi transaksi</text>
+<polyline points="250,73 290,73 290,205 340,205" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="340,205 331.13005077220714,209.61779175541483 331.13005077220714,200.38220824458517" fill="#65758b"/>
+<polyline points="250,252 340,252" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="340,252 331.13005077220714,256.6177917554148 331.13005077220714,247.38220824458517" fill="#65758b"/>
+<polyline points="250,430 300,430 300,290 340,290" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="340,290 331.13005077220714,294.6177917554148 331.13005077220714,285.3822082445852" fill="#65758b"/>
+<polyline points="620,250 710,250" fill="none" stroke="#65758b" stroke-width="1.6"/>
+<polygon points="710,250 701.1300507722071,254.61779175541483 701.1300507722071,245.38220824458517" fill="#65758b"/>
+<text x="259" y="62" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Cari / lamar</text>
+<text x="257" y="242" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Kelola</text>
+<text x="260" y="449" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Tinjau</text>
+<text x="635" y="239" fill="#17243b" font-family="Arial,sans-serif" font-size="12" font-weight="400">Kirim</text>
+</svg>
